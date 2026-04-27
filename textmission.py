@@ -45,7 +45,19 @@
 
 
 
-    
+
+
+# user='john Manners'
+
+# user_str=user.capitalize()
+# print(user_str)
+
+
+# user=input("adiniz daxil edin ").capitalize()
+# print(user)
+
+
+
 
 
 
